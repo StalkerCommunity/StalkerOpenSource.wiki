@@ -1,1 +1,1 @@
-Welcome to the StalkerOpenSource wiki!
+Добро пожаловать в базу знаний проекта StalkerOpenSource!
